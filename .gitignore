@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.tools/
+.artifacts/
+dist/
+.vs/
+*.user
+/dist-*/
+/artifacts/
+*.suo
+*.log
+.DS_Store
